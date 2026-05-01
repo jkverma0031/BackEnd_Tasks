@@ -1,0 +1,2 @@
+how to get static files on the website using the server 
+1. have to require the path module

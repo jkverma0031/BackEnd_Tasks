@@ -1,0 +1,30 @@
+package.json is a third party module, so to store dependecies we need pacakge.json.
+
+package.json have the express. 
+lock.json have the information of things which express depends on.
+
+
+problem with Node
+- create server - then listen - then routing - then error handling - 
+
+in express, express have given those powers already bydefault to routing request methods(get, post, ).
+
+whenever we go to the landing page, then the first request is always get request.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

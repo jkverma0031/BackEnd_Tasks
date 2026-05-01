@@ -1,0 +1,27 @@
+
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Home Page</title>
+    </head>
+    <body>
+        <h1>This is <%= stu.name%> website</h1>
+        <h1>Age: <%= stu.age%></h1>
+        <h1>Roll No: <%= stu.rollno%></h1>
+        <h1>Email: <%= stu.email%></h1>
+        <h2>Hobbies: <%= stu.hobbies[1] %></h2>
+        <h2>Hobbies: <%= stu.hobbies %></h2>
+        <h2>Hobbies using forEach: <% stu.hobbies.forEach((hob) => { %> <%= hob %> <% }); %></h2>
+        <h2>Hobbies using for loop: <% for(let i=0; i<stu.hobbies.length; i++){ %> <%= stu.hobbies[i] %> <% }; %></h2>
+
+    </body>
+</html>
+
+
+
+
+
+
+
+
